@@ -1,0 +1,6 @@
+{
+  "name": "ChatReals",
+  "description": "Assistente de IA conversacional com memória contínua entre chats, linha de raciocínio visível, voz ao vivo e análise de prints.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
